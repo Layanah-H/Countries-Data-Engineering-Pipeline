@@ -1,0 +1,472 @@
+column,reason
+assets,100% empty
+calling_codes,"phone codes, identifier only"
+leaders,same 'paid plans only' placeholder in every row
+tlds,"web domains, identifier only"
+names.alternates,translations / native names / naming variants
+names.native.abk.common,translations / native names / naming variants
+names.native.abk.official,translations / native names / naming variants
+names.native.rus.common,translations / native names / naming variants
+names.native.rus.official,translations / native names / naming variants
+names.translations.ara.common,translations / native names / naming variants
+names.translations.ara.official,translations / native names / naming variants
+names.translations.deu.common,translations / native names / naming variants
+names.translations.deu.official,translations / native names / naming variants
+names.translations.fra.common,translations / native names / naming variants
+names.translations.fra.official,translations / native names / naming variants
+names.translations.hun.common,translations / native names / naming variants
+names.translations.hun.official,translations / native names / naming variants
+names.translations.ita.common,translations / native names / naming variants
+names.translations.ita.official,translations / native names / naming variants
+names.translations.jpn.common,translations / native names / naming variants
+names.translations.jpn.official,translations / native names / naming variants
+names.translations.kor.common,translations / native names / naming variants
+names.translations.kor.official,translations / native names / naming variants
+names.translations.nld.common,translations / native names / naming variants
+names.translations.nld.official,translations / native names / naming variants
+names.translations.pol.common,translations / native names / naming variants
+names.translations.pol.official,translations / native names / naming variants
+names.translations.por.common,translations / native names / naming variants
+names.translations.por.official,translations / native names / naming variants
+names.translations.rus.common,translations / native names / naming variants
+names.translations.rus.official,translations / native names / naming variants
+names.translations.spa.common,translations / native names / naming variants
+names.translations.spa.official,translations / native names / naming variants
+names.translations.swe.common,translations / native names / naming variants
+names.translations.swe.official,translations / native names / naming variants
+names.translations.tur.common,translations / native names / naming variants
+names.translations.tur.official,translations / native names / naming variants
+names.translations.zho.common,translations / native names / naming variants
+names.translations.zho.official,translations / native names / naming variants
+codes.ccn3,other code systems (alpha_2/alpha_3 kept)
+codes.cioc,other code systems (alpha_2/alpha_3 kept)
+codes.fifa,other code systems (alpha_2/alpha_3 kept)
+codes.fips,other code systems (alpha_2/alpha_3 kept)
+codes.gec,other code systems (alpha_2/alpha_3 kept)
+flag.colors.dominant,flag images and colour metadata
+flag.colors.palette,flag images and colour metadata
+flag.colors.prominent,flag images and colour metadata
+flag.colors.swatches.dark_muted,flag images and colour metadata
+flag.colors.swatches.dark_vibrant,flag images and colour metadata
+flag.colors.swatches.light_muted,flag images and colour metadata
+flag.colors.swatches.light_vibrant,flag images and colour metadata
+flag.colors.swatches.muted,flag images and colour metadata
+flag.colors.swatches.vibrant,flag images and colour metadata
+flag.description,flag images and colour metadata
+flag.emoji,flag images and colour metadata
+flag.html_entity,flag images and colour metadata
+flag.unicode,flag images and colour metadata
+flag.url_png,flag images and colour metadata
+flag.url_svg,flag images and colour metadata
+area.miles,duplicate of area.kilometers
+cars.driving_side,"driving side / signs, not used"
+cars.signs,"driving side / signs, not used"
+classification.iso_status,other classification detail
+classification.un_observer,other classification detail
+date.academic_year_start.day,"calendar conventions, not analytical"
+date.academic_year_start.month,"calendar conventions, not analytical"
+date.fiscal_year_start.corporate.basis,"calendar conventions, not analytical"
+date.fiscal_year_start.corporate.day,"calendar conventions, not analytical"
+date.fiscal_year_start.corporate.month,"calendar conventions, not analytical"
+date.fiscal_year_start.government.day,"calendar conventions, not analytical"
+date.fiscal_year_start.government.month,"calendar conventions, not analytical"
+date.fiscal_year_start.personal.day,"calendar conventions, not analytical"
+date.fiscal_year_start.personal.month,"calendar conventions, not analytical"
+date.start_of_week,"calendar conventions, not analytical"
+demonyms.eng.f,text labels
+demonyms.eng.m,text labels
+demonyms.fra.f,text labels
+demonyms.fra.m,text labels
+descriptions.long,free text
+descriptions.short,free text
+links.google_maps,URLs
+links.official,URLs
+links.open_street_maps,URLs
+links.wikipedia,URLs
+memberships.african_union,not used in Milestone 1 analysis
+memberships.arab_league,not used in Milestone 1 analysis
+memberships.asean,not used in Milestone 1 analysis
+memberships.brics,not used in Milestone 1 analysis
+memberships.commonwealth,not used in Milestone 1 analysis
+memberships.eu,not used in Milestone 1 analysis
+memberships.eurozone,not used in Milestone 1 analysis
+memberships.g20,not used in Milestone 1 analysis
+memberships.g7,not used in Milestone 1 analysis
+memberships.nato,not used in Milestone 1 analysis
+memberships.oecd,not used in Milestone 1 analysis
+memberships.opec,not used in Milestone 1 analysis
+memberships.schengen,not used in Milestone 1 analysis
+memberships.un,not used in Milestone 1 analysis
+number_format.decimal_separator,formatting conventions
+number_format.thousands_separator,formatting conventions
+parent.alpha_2,"parent state, only ~22% filled"
+parent.alpha_3,"parent state, only ~22% filled"
+postal_code.format,postal formats
+postal_code.regex,postal formats
+units.measurement_system,measurement conventions
+units.temperature_scale,measurement conventions
+_meta.lastUpdatedTimestamp,API bookkeeping
+names.native.prs.common,translations / native names / naming variants
+names.native.prs.official,translations / native names / naming variants
+names.native.pus.common,translations / native names / naming variants
+names.native.pus.official,translations / native names / naming variants
+names.native.tuk.common,translations / native names / naming variants
+names.native.tuk.official,translations / native names / naming variants
+names.translations.bre.common,translations / native names / naming variants
+names.translations.bre.official,translations / native names / naming variants
+names.translations.ces.common,translations / native names / naming variants
+names.translations.ces.official,translations / native names / naming variants
+names.translations.cym.common,translations / native names / naming variants
+names.translations.cym.official,translations / native names / naming variants
+names.translations.est.common,translations / native names / naming variants
+names.translations.est.official,translations / native names / naming variants
+names.translations.fas.common,translations / native names / naming variants
+names.translations.fas.official,translations / native names / naming variants
+names.translations.fin.common,translations / native names / naming variants
+names.translations.fin.official,translations / native names / naming variants
+names.translations.hrv.common,translations / native names / naming variants
+names.translations.hrv.official,translations / native names / naming variants
+names.translations.ind.common,translations / native names / naming variants
+names.translations.ind.official,translations / native names / naming variants
+names.translations.slk.common,translations / native names / naming variants
+names.translations.slk.official,translations / native names / naming variants
+names.translations.srp.common,translations / native names / naming variants
+names.translations.srp.official,translations / native names / naming variants
+names.translations.urd.common,translations / native names / naming variants
+names.translations.urd.official,translations / native names / naming variants
+names.native.sqi.common,translations / native names / naming variants
+names.native.sqi.official,translations / native names / naming variants
+economy.gini_coefficient.2016,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2017,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2018,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2019,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2020,"Gini by year, mostly empty (1-31% per year)"
+names.native.ara.common,translations / native names / naming variants
+names.native.ara.official,translations / native names / naming variants
+economy.gini_coefficient.1988,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.1995,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2011,"Gini by year, mostly empty (1-31% per year)"
+names.native.eng.common,translations / native names / naming variants
+names.native.eng.official,translations / native names / naming variants
+names.native.smo.common,translations / native names / naming variants
+names.native.smo.official,translations / native names / naming variants
+names.native.cat.common,translations / native names / naming variants
+names.native.cat.official,translations / native names / naming variants
+names.native.por.common,translations / native names / naming variants
+names.native.por.official,translations / native names / naming variants
+economy.gini_coefficient.2000,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2008,"Gini by year, mostly empty (1-31% per year)"
+names.native.grn.common,translations / native names / naming variants
+names.native.grn.official,translations / native names / naming variants
+names.native.spa.common,translations / native names / naming variants
+names.native.spa.official,translations / native names / naming variants
+economy.gini_coefficient.2021,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2022,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2023,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2024,"Gini by year, mostly empty (1-31% per year)"
+names.native.hye.common,translations / native names / naming variants
+names.native.hye.official,translations / native names / naming variants
+names.native.nld.common,translations / native names / naming variants
+names.native.nld.official,translations / native names / naming variants
+names.native.pap.common,translations / native names / naming variants
+names.native.pap.official,translations / native names / naming variants
+economy.gini_coefficient.2010,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2014,"Gini by year, mostly empty (1-31% per year)"
+names.native.deu.common,translations / native names / naming variants
+names.native.deu.official,translations / native names / naming variants
+names.native.aze.common,translations / native names / naming variants
+names.native.aze.official,translations / native names / naming variants
+economy.gini_coefficient.2001,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2002,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2003,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2004,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2005,"Gini by year, mostly empty (1-31% per year)"
+names.native.ben.common,translations / native names / naming variants
+names.native.ben.official,translations / native names / naming variants
+names.native.bel.common,translations / native names / naming variants
+names.native.bel.official,translations / native names / naming variants
+names.native.fra.common,translations / native names / naming variants
+names.native.fra.official,translations / native names / naming variants
+names.native.bjz.common,translations / native names / naming variants
+names.native.bjz.official,translations / native names / naming variants
+economy.gini_coefficient.1996,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.1997,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.1998,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.1999,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2015,"Gini by year, mostly empty (1-31% per year)"
+names.native.dzo.common,translations / native names / naming variants
+names.native.dzo.official,translations / native names / naming variants
+economy.gini_coefficient.2007,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2012,"Gini by year, mostly empty (1-31% per year)"
+names.native.aym.common,translations / native names / naming variants
+names.native.aym.official,translations / native names / naming variants
+names.native.que.common,translations / native names / naming variants
+names.native.que.official,translations / native names / naming variants
+names.native.bos.common,translations / native names / naming variants
+names.native.bos.official,translations / native names / naming variants
+names.native.hrv.common,translations / native names / naming variants
+names.native.hrv.official,translations / native names / naming variants
+names.native.srp.common,translations / native names / naming variants
+names.native.srp.official,translations / native names / naming variants
+names.native.tsn.common,translations / native names / naming variants
+names.native.tsn.official,translations / native names / naming variants
+economy.gini_coefficient.1985,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.1993,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2009,"Gini by year, mostly empty (1-31% per year)"
+names.native.nor.common,translations / native names / naming variants
+names.native.nor.official,translations / native names / naming variants
+names.native.msa.common,translations / native names / naming variants
+names.native.msa.official,translations / native names / naming variants
+names.native.bul.common,translations / native names / naming variants
+names.native.bul.official,translations / native names / naming variants
+names.native.run.common,translations / native names / naming variants
+names.native.run.official,translations / native names / naming variants
+economy.gini_coefficient.1992,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2006,"Gini by year, mostly empty (1-31% per year)"
+economy.gini_coefficient.2013,"Gini by year, mostly empty (1-31% per year)"
+names.native.khm.common,translations / native names / naming variants
+names.native.khm.official,translations / native names / naming variants
+names.native.sag.common,translations / native names / naming variants
+names.native.sag.official,translations / native names / naming variants
+names.native.zho.common,translations / native names / naming variants
+names.native.zho.official,translations / native names / naming variants
+names.native.zdj.common,translations / native names / naming variants
+names.native.zdj.official,translations / native names / naming variants
+names.native.kon.common,translations / native names / naming variants
+names.native.kon.official,translations / native names / naming variants
+names.native.lin.common,translations / native names / naming variants
+names.native.lin.official,translations / native names / naming variants
+names.native.rar.common,translations / native names / naming variants
+names.native.rar.official,translations / native names / naming variants
+economy.gini_coefficient.2025,"Gini by year, mostly empty (1-31% per year)"
+names.native.ell.common,translations / native names / naming variants
+names.native.ell.official,translations / native names / naming variants
+names.native.tur.common,translations / native names / naming variants
+names.native.tur.official,translations / native names / naming variants
+names.native.ces.common,translations / native names / naming variants
+names.native.ces.official,translations / native names / naming variants
+names.native.slk.common,translations / native names / naming variants
+names.native.slk.official,translations / native names / naming variants
+names.native.lua.common,translations / native names / naming variants
+names.native.lua.official,translations / native names / naming variants
+names.native.swa.common,translations / native names / naming variants
+names.native.swa.official,translations / native names / naming variants
+names.native.dan.common,translations / native names / naming variants
+names.native.dan.official,translations / native names / naming variants
+names.native.tir.common,translations / native names / naming variants
+names.native.tir.official,translations / native names / naming variants
+names.native.est.common,translations / native names / naming variants
+names.native.est.official,translations / native names / naming variants
+names.native.ssw.common,translations / native names / naming variants
+names.native.ssw.official,translations / native names / naming variants
+economy.gini_coefficient.1994,"Gini by year, mostly empty (1-31% per year)"
+names.native.amh.common,translations / native names / naming variants
+names.native.amh.official,translations / native names / naming variants
+names.native.fao.common,translations / native names / naming variants
+names.native.fao.official,translations / native names / naming variants
+names.native.fij.common,translations / native names / naming variants
+names.native.fij.official,translations / native names / naming variants
+names.native.hif.common,translations / native names / naming variants
+names.native.hif.official,translations / native names / naming variants
+names.native.fin.common,translations / native names / naming variants
+names.native.fin.official,translations / native names / naming variants
+names.native.swe.common,translations / native names / naming variants
+names.native.swe.official,translations / native names / naming variants
+names.native.kat.common,translations / native names / naming variants
+names.native.kat.official,translations / native names / naming variants
+economy.gini_coefficient.1991,"Gini by year, mostly empty (1-31% per year)"
+names.native.kal.common,translations / native names / naming variants
+names.native.kal.official,translations / native names / naming variants
+names.native.cha.common,translations / native names / naming variants
+names.native.cha.official,translations / native names / naming variants
+names.native.nrf.common,translations / native names / naming variants
+names.native.nrf.official,translations / native names / naming variants
+names.native.pov.common,translations / native names / naming variants
+names.native.pov.official,translations / native names / naming variants
+names.native.hat.common,translations / native names / naming variants
+names.native.hat.official,translations / native names / naming variants
+names.native.hun.common,translations / native names / naming variants
+names.native.hun.official,translations / native names / naming variants
+names.native.isl.common,translations / native names / naming variants
+names.native.isl.official,translations / native names / naming variants
+names.native.hin.common,translations / native names / naming variants
+names.native.hin.official,translations / native names / naming variants
+names.native.tam.common,translations / native names / naming variants
+names.native.tam.official,translations / native names / naming variants
+names.native.ind.common,translations / native names / naming variants
+names.native.ind.official,translations / native names / naming variants
+names.native.fas.common,translations / native names / naming variants
+names.native.fas.official,translations / native names / naming variants
+names.native.arc.common,translations / native names / naming variants
+names.native.arc.official,translations / native names / naming variants
+names.native.ckb.common,translations / native names / naming variants
+names.native.ckb.official,translations / native names / naming variants
+names.native.gle.common,translations / native names / naming variants
+names.native.gle.official,translations / native names / naming variants
+names.native.glv.common,translations / native names / naming variants
+names.native.glv.official,translations / native names / naming variants
+names.native.heb.common,translations / native names / naming variants
+names.native.heb.official,translations / native names / naming variants
+names.native.ita.common,translations / native names / naming variants
+names.native.ita.official,translations / native names / naming variants
+names.native.jam.common,translations / native names / naming variants
+names.native.jam.official,translations / native names / naming variants
+names.native.jpn.common,translations / native names / naming variants
+names.native.jpn.official,translations / native names / naming variants
+names.native.kaz.common,translations / native names / naming variants
+names.native.kaz.official,translations / native names / naming variants
+names.native.gil.common,translations / native names / naming variants
+names.native.gil.official,translations / native names / naming variants
+names.native.kir.common,translations / native names / naming variants
+names.native.kir.official,translations / native names / naming variants
+names.native.lao.common,translations / native names / naming variants
+names.native.lao.official,translations / native names / naming variants
+names.native.lav.common,translations / native names / naming variants
+names.native.lav.official,translations / native names / naming variants
+names.native.sot.common,translations / native names / naming variants
+names.native.sot.official,translations / native names / naming variants
+economy.gini_coefficient.1986,"Gini by year, mostly empty (1-31% per year)"
+names.native.lit.common,translations / native names / naming variants
+names.native.lit.official,translations / native names / naming variants
+names.native.ltz.common,translations / native names / naming variants
+names.native.ltz.official,translations / native names / naming variants
+names.native.mlg.common,translations / native names / naming variants
+names.native.mlg.official,translations / native names / naming variants
+names.native.nya.common,translations / native names / naming variants
+names.native.nya.official,translations / native names / naming variants
+names.native.div.common,translations / native names / naming variants
+names.native.div.official,translations / native names / naming variants
+names.native.mlt.common,translations / native names / naming variants
+names.native.mlt.official,translations / native names / naming variants
+names.native.mah.common,translations / native names / naming variants
+names.native.mah.official,translations / native names / naming variants
+names.native.mfe.common,translations / native names / naming variants
+names.native.mfe.official,translations / native names / naming variants
+names.native.ron.common,translations / native names / naming variants
+names.native.ron.official,translations / native names / naming variants
+names.native.mon.common,translations / native names / naming variants
+names.native.mon.official,translations / native names / naming variants
+names.native.cnr.common,translations / native names / naming variants
+names.native.cnr.official,translations / native names / naming variants
+names.native.zgh.common,translations / native names / naming variants
+names.native.zgh.official,translations / native names / naming variants
+economy.gini_coefficient.1990,"Gini by year, mostly empty (1-31% per year)"
+names.native.mya.common,translations / native names / naming variants
+names.native.mya.official,translations / native names / naming variants
+names.native.afr.common,translations / native names / naming variants
+names.native.afr.official,translations / native names / naming variants
+names.native.her.common,translations / native names / naming variants
+names.native.her.official,translations / native names / naming variants
+names.native.hgm.common,translations / native names / naming variants
+names.native.hgm.official,translations / native names / naming variants
+names.native.kwn.common,translations / native names / naming variants
+names.native.kwn.official,translations / native names / naming variants
+names.native.loz.common,translations / native names / naming variants
+names.native.loz.official,translations / native names / naming variants
+names.native.ndo.common,translations / native names / naming variants
+names.native.ndo.official,translations / native names / naming variants
+names.native.nau.common,translations / native names / naming variants
+names.native.nau.official,translations / native names / naming variants
+names.native.nep.common,translations / native names / naming variants
+names.native.nep.official,translations / native names / naming variants
+economy.gini_coefficient.1984,"Gini by year, mostly empty (1-31% per year)"
+names.native.mri.common,translations / native names / naming variants
+names.native.mri.official,translations / native names / naming variants
+names.native.nzs.common,translations / native names / naming variants
+names.native.nzs.official,translations / native names / naming variants
+names.native.niu.common,translations / native names / naming variants
+names.native.niu.official,translations / native names / naming variants
+names.native.pih.common,translations / native names / naming variants
+names.native.pih.official,translations / native names / naming variants
+names.native.kor.common,translations / native names / naming variants
+names.native.kor.official,translations / native names / naming variants
+names.native.mkd.common,translations / native names / naming variants
+names.native.mkd.official,translations / native names / naming variants
+names.native.cal.common,translations / native names / naming variants
+names.native.cal.official,translations / native names / naming variants
+names.native.nno.common,translations / native names / naming variants
+names.native.nno.official,translations / native names / naming variants
+names.native.nob.common,translations / native names / naming variants
+names.native.nob.official,translations / native names / naming variants
+names.native.sme.common,translations / native names / naming variants
+names.native.sme.official,translations / native names / naming variants
+names.native.urd.common,translations / native names / naming variants
+names.native.urd.official,translations / native names / naming variants
+names.native.pau.common,translations / native names / naming variants
+names.native.pau.official,translations / native names / naming variants
+names.native.hmo.common,translations / native names / naming variants
+names.native.hmo.official,translations / native names / naming variants
+names.native.tpi.common,translations / native names / naming variants
+names.native.tpi.official,translations / native names / naming variants
+names.native.fil.common,translations / native names / naming variants
+names.native.fil.official,translations / native names / naming variants
+names.native.pol.common,translations / native names / naming variants
+names.native.pol.official,translations / native names / naming variants
+names.native.kin.common,translations / native names / naming variants
+names.native.kin.official,translations / native names / naming variants
+names.native.crs.common,translations / native names / naming variants
+names.native.crs.official,translations / native names / naming variants
+names.native.slv.common,translations / native names / naming variants
+names.native.slv.official,translations / native names / naming variants
+names.native.som.common,translations / native names / naming variants
+names.native.som.official,translations / native names / naming variants
+names.native.nbl.common,translations / native names / naming variants
+names.native.nbl.official,translations / native names / naming variants
+names.native.nso.common,translations / native names / naming variants
+names.native.nso.official,translations / native names / naming variants
+names.native.tso.common,translations / native names / naming variants
+names.native.tso.official,translations / native names / naming variants
+names.native.ven.common,translations / native names / naming variants
+names.native.ven.official,translations / native names / naming variants
+names.native.xho.common,translations / native names / naming variants
+names.native.xho.official,translations / native names / naming variants
+names.native.zul.common,translations / native names / naming variants
+names.native.zul.official,translations / native names / naming variants
+names.native.oss.common,translations / native names / naming variants
+names.native.oss.official,translations / native names / naming variants
+names.native.sin.common,translations / native names / naming variants
+names.native.sin.official,translations / native names / naming variants
+names.native.gsw.common,translations / native names / naming variants
+names.native.gsw.official,translations / native names / naming variants
+names.native.roh.common,translations / native names / naming variants
+names.native.roh.official,translations / native names / naming variants
+names.native.tgk.common,translations / native names / naming variants
+names.native.tgk.official,translations / native names / naming variants
+names.native.tha.common,translations / native names / naming variants
+names.native.tha.official,translations / native names / naming variants
+names.native.tet.common,translations / native names / naming variants
+names.native.tet.official,translations / native names / naming variants
+names.native.tkl.common,translations / native names / naming variants
+names.native.tkl.official,translations / native names / naming variants
+names.native.ton.common,translations / native names / naming variants
+names.native.ton.official,translations / native names / naming variants
+names.native.tvl.common,translations / native names / naming variants
+names.native.tvl.official,translations / native names / naming variants
+names.native.ukr.common,translations / native names / naming variants
+names.native.ukr.official,translations / native names / naming variants
+names.native.uzb.common,translations / native names / naming variants
+names.native.uzb.official,translations / native names / naming variants
+names.native.bis.common,translations / native names / naming variants
+names.native.bis.official,translations / native names / naming variants
+names.native.lat.common,translations / native names / naming variants
+names.native.lat.official,translations / native names / naming variants
+names.native.vie.common,translations / native names / naming variants
+names.native.vie.official,translations / native names / naming variants
+names.native.mey.common,translations / native names / naming variants
+names.native.mey.official,translations / native names / naming variants
+names.native.bwg.common,translations / native names / naming variants
+names.native.bwg.official,translations / native names / naming variants
+names.native.kck.common,translations / native names / naming variants
+names.native.kck.official,translations / native names / naming variants
+names.native.khi.common,translations / native names / naming variants
+names.native.khi.official,translations / native names / naming variants
+names.native.ndc.common,translations / native names / naming variants
+names.native.ndc.official,translations / native names / naming variants
+names.native.nde.common,translations / native names / naming variants
+names.native.nde.official,translations / native names / naming variants
+names.native.sna.common,translations / native names / naming variants
+names.native.sna.official,translations / native names / naming variants
+names.native.toi.common,translations / native names / naming variants
+names.native.toi.official,translations / native names / naming variants
+names.native.zib.common,translations / native names / naming variants
+names.native.zib.official,translations / native names / naming variants
